@@ -618,5 +618,10 @@
     "id": "2026-12-03-op-ieder-potje-past-een-dekseltje",
     "normalizedKey": "opiederpotjepasteendekseltje",
     "dateISO": "2026-12-03"
+  },
+  {
+    "id": "2026-12-05-de-ochtendstond",
+    "normalizedKey": "deochtendstond",
+    "dateISO": "2026-12-05"
   }
 ]
