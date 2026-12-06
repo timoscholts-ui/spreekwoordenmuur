@@ -623,5 +623,10 @@
     "id": "2026-12-05-de-ochtendstond",
     "normalizedKey": "deochtendstond",
     "dateISO": "2026-12-05"
+  },
+  {
+    "id": "2026-12-06-wie-appelen-vaart-die-appelen-eet",
+    "normalizedKey": "wieappelenvaartdieappeleneet",
+    "dateISO": "2026-12-06"
   }
 ]
